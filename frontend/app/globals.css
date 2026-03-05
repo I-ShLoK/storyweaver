@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-slate-100;
+}
+
+.glass-panel {
+  @apply bg-surface/80 backdrop-blur-xl border border-borderSoft rounded-2xl shadow-soft;
+}
+
+.pill {
+  @apply inline-flex items-center gap-2 rounded-full bg-surface/80 px-3 py-1 text-xs font-medium text-slate-300 border border-borderSoft;
+}
+
+.primary-btn {
+  @apply inline-flex items-center justify-center rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white shadow-soft transition hover:bg-accentSoft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.secondary-btn {
+  @apply inline-flex items-center justify-center rounded-lg bg-surface px-3 py-2 text-xs font-medium text-slate-200 border border-borderSoft transition hover:bg-surface/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+}
+
